@@ -1,0 +1,10 @@
+{
+  "rows": 2880,
+  "expected": 2880,
+  "issues": {},
+  "zero_volume": 0,
+  "parquet_verified": true,
+  "first_open": "2024-12-31T00:00:00+00:00",
+  "last_open": "2025-01-01T23:59:00+00:00",
+  "max_intraminute_range_pct": 0.5391482031415741
+}

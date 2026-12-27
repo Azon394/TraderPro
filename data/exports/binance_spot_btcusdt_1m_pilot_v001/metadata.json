@@ -1,0 +1,31 @@
+{
+  "version": "pilot_v001",
+  "source": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/",
+  "market": "spot",
+  "symbol": "BTCUSDT",
+  "interval_seconds": 60,
+  "volume_unit": "BTC",
+  "quote": "USDT",
+  "days_utc": [
+    "2024-12-31",
+    "2025-01-01"
+  ],
+  "timestamps": "UTC us, inclusive close from source (ms in 2024, us in 2025)",
+  "terms": "https://data.binance.vision/faq.pdf",
+  "pyarrow": "27.0.0",
+  "rows": 2880,
+  "parquet_sha256": "41bf88d0e33c298b94c3a8343badf02cecbbea637e586b4ad7bb7299e904ae12",
+  "files": [
+    [
+      1,
+      "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2024-12-31.zip",
+      "756551b6eb4f0a0173af3333762e6c95d08c7503bb3b7b79807e10a02575a4af"
+    ],
+    [
+      2,
+      "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2025-01-01.zip",
+      "10a12909f1b0e3fcc6b7f502e5ea9be5d1ba3455dd8ab16cc61c8650640ba7c0"
+    ]
+  ],
+  "generated_utc": "2026-12-27T19:42:45.354038+00:00"
+}
